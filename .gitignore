@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Office 临时文件
+~$*.xlsx
+~$*.docx
+~$*.pptx
+*.tmp
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 个人笔记 - 不上传到公开仓库
+私人备忘/
+notes_private/
+.private/
+
+# 草稿和未发布内容
+drafts/
+unpublished/
